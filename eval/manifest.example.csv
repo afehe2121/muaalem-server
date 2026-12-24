@@ -1,0 +1,4 @@
+file,group,surah,from_ayah,to_ayah,labels,consent_id
+recordings/man_001_correct.wav,man,1,2,3,correct,C-0001
+recordings/man_002_sub.wav,man,1,2,3,"[{""type"": ""substitution"", ""word_index"": 0, ""letter"": ""ح""}]",C-0002
+recordings/woman_001_madd.wav,woman,1,2,3,"[{""type"": ""madd"", ""word_index"": 3, ""letter"": ""ا""}]",C-0003

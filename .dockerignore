@@ -1,0 +1,17 @@
+.git
+**/__pycache__
+**/*.pyc
+.pytest_cache
+venv
+.venv
+recordings
+eval/reports
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.webm
+*.aac
+hf-cache
+.env
